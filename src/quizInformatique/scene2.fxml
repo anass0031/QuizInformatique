@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="quizInformatique.Scene2Controller"
+      spacing="10" style="-fx-padding: 20px;">
+
+    <Label fx:id="emailLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+
+    <GridPane hgap="10" vgap="10">
+
+        <Label text="1. JVM vs JDK vs JRE ?" GridPane.rowIndex="0"/>
+        <TextField fx:id="q1" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="2. Garbage Collector ?" GridPane.rowIndex="1"/>
+        <TextField fx:id="q2" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="3. Thread vs Runnable vs ExecutorService ?" GridPane.rowIndex="2"/>
+        <TextField fx:id="q3" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="4. Generics ?" GridPane.rowIndex="3"/>
+        <TextField fx:id="q4" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="5. Immutabilité ?" GridPane.rowIndex="4"/>
+        <TextField fx:id="q5" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="6. HashMap vs LinkedHashMap vs TreeMap ?" GridPane.rowIndex="5"/>
+        <TextField fx:id="q6" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="7. volatile vs synchronized ?" GridPane.rowIndex="6"/>
+        <TextField fx:id="q7" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="8. ClassLoader ?" GridPane.rowIndex="7"/>
+        <TextField fx:id="q8" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+        <Label text="9. Streams : intermédiaire vs terminal ?" GridPane.rowIndex="8"/>
+        <TextField fx:id="q9" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+        <Label text="10. submit vs execute ?" GridPane.rowIndex="9"/>
+        <TextField fx:id="q10" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+
+    </GridPane>
+
+    <Button text="Soumettre l'enquête" fx:id="submitButton" />
+</VBox>

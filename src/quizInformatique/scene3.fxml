@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="quizInformatique.Scene3Controller"
+      spacing="10" style="-fx-padding: 20px;">
+
+    <Label fx:id="emailLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+
+    <VBox fx:id="answersBox" spacing="5"/>
+
+    <HBox spacing="20">
+        <Button fx:id="editButton" text="Modifier mes réponses"/>
+        <Button fx:id="quitButton" text="Quitter"/>
+    </HBox>
+</VBox>
